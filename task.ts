@@ -2,7 +2,7 @@ import { Feature } from '@tak-ps/node-cot';
 import type { Static, TSchema } from '@sinclair/typebox';
 import { Type } from '@sinclair/typebox';
 import { Value } from '@sinclair/typebox/value';
-import ETL, { DataFlowType, SchemaType, handler as internal, local, InvocationType } from '@tak-ps/etl';
+import ETL, { DataFlowType, SchemaType, handler as internal, local, InvocationType, fetch } from '@tak-ps/etl';
 import type { Event } from '@tak-ps/etl';
 
 const GARMIN_BASE = 'https://share.garmin.com';
